@@ -1188,10 +1188,6 @@ body {
   filter: invert(1);
 }
 
-[data-theme="dark"] #daily {
-  background-color: #2B2823;
-}
-
 :root[data-theme="dark"] .article-content img {
   filter: brightness(0.88);
   transition: filter 0.3s ease;

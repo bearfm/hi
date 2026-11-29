@@ -2,7 +2,7 @@
 layout: post
 title:  "通过书籍，能做到的事"
 author: me
-categories: [ Travelogue ]
+categories: [ Lifestyle,Notepad ]
 image: https://cos.ezradio.net/post/6ba54241d6c3cc567c9c18ca6eac3e86.avif?imageSlim
 featured: true
 hidden: true
