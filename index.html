@@ -3,8 +3,6 @@ layout: default
 title: 肆季物語
 ---
 
-{% if page.url == "/" %}
-
 <!-- Site Title
 ================================================== -->
 <div class="banner" id="themeBanner" style="background-image:url({% include banner.html %})">
@@ -13,20 +11,8 @@ title: 肆季物語
         <p class="lead" id="en"></p>
     </div>
 </div>
-<script>
-(function () {
-  var base = "https://cos.ezradio.net/theme/banner/";
-  var tail = new Date().getDate() % 10;
-  var url  = base + "tbh" + tail + ".avif";
-  var el   = document.getElementById("themeBanner");
-  if (!el) return;
-  var probe = new Image();
-  probe.onload  = function () { el.style.backgroundImage = "url(" + url + ")"; };
-  probe.onerror = function () { /* 保持 banner.html 的兜底图不变 */ };
-  probe.src = url;
-})();
-</script>
 
+{% if page.url == "/" %}
 <!-- Featured
 ================================================== -->
 <div class="site-content">
@@ -55,6 +41,9 @@ title: 肆季物語
 
 <!-- Posts Index
 ================================================== -->
+<div class="site-content">
+<div class="container">
+<div class="main-content">
 <section class="recent-posts">
 
     <div class="section-title">
@@ -93,4 +82,17 @@ function icibaCallback(data) {
 var s = document.createElement('script');
 s.src = 'https://open.iciba.com/dsapi/?callback=icibaCallback';
 document.body.appendChild(s);
+</script>
+<script>
+(function () {
+  var base = "https://cos.ezradio.net/theme/banner/";
+  var tail = new Date().getDate() % 10;
+  var url  = base + "tbh" + tail + ".avif";
+  var el   = document.getElementById("themeBanner");
+  if (!el) return;
+  var probe = new Image();
+  probe.onload  = function () { el.style.backgroundImage = "url(" + url + ")"; };
+  probe.onerror = function () { /* 保持 banner.html 的兜底图不变 */ };
+  probe.src = url;
+})();
 </script>
