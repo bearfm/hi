@@ -917,7 +917,7 @@ img {
     margin-block-end: -17px;
     margin-inline-start: 49%;
     font-size: 30px;
-    color: var(--bs-color-secondary);
+    color: var(--bs-border-color);
 }
 
 .pointerup i.fa {
