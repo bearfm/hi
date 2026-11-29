@@ -1026,6 +1026,7 @@ iframe {
 }
 
 .card .img-fluid {
+    object-fit: cover;
     width: 100%;
     aspect-ratio: 8 / 5;
     border-start-start-radius: .25rem;
