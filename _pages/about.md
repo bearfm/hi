@@ -12,11 +12,17 @@ comments: true
 
 <blockquote>有一天，我想要把中国看遍<br/>有一天，我想要把世界看遍</blockquote>
 
-<p>我走过许多地方的路，行过许多地方的桥，看过许多次数的云，喝过许多种类的酒，但脚步却一直不曾停下。我在追寻五湖四海中的绚烂，也在思考三餐四季里的意义。用脚步丈量山河湖海，用目光捕捉人文世界。去向未知的远方，探寻大地的脉络；俯瞰身边的视界，记录人文的华章。在理想与现实交界处，悄悄写下一个人所见的真相与邂逅。</p>
+<p>我走过许多地方的路，行过许多地方的桥，看过许多次数的云，喝过许多种类的酒，但却一直不曾因何而停下。我追寻五湖四海中的绚烂，也思考三餐四季里的意义，用脚步丈量山川湖泊，用眼睛发现好奇的美。在理想与现实交界处，悄悄写下一个人所见的真相与邂逅。</p>
 
 <h3>联系方式</h3>
 
-<p><a target="_blank" href="#" class="btn btn-success"><i class="fa-brands fa-weixin"></i>微信</a> <a target="_blank" href="https://github.com/bearfm" class="btn btn-dark"><i class="fa-brands fa-github"></i>Github</a> <a target="_blank" href="#" class="btn btn-info"><i class="fa-solid fa-envelope"></i>Email</a></p>
+<p><a href="javascript:void(0);" class="btn btn-success"
+   data-bs-toggle="popover"
+   data-bs-trigger="hover"
+   data-bs-placement="top"
+   data-bs-html="true"
+   data-bs-title="微信扫码"
+   data-bs-content='<img src="https://cos.ezradio.net/post/88512871bed01e129d0a87dcb866ac20.avif?imageSlim" alt="微信二维码" style="width:150px;height:150px;display:block;">'><i class="fa-brands fa-weixin"></i>微信</a> <a target="_blank" href="https://github.com/bearfm" class="btn btn-dark"><i class="fa-brands fa-github"></i>Github</a> <a  href="javascript:void(0);" class="btn btn-info" id="copyEmail" title="点击复制邮箱"><i class="fa-solid fa-envelope"></i>Email</a></p>
 
 <p>行做笔，心当墨。记录跋山涉水的个人感悟；路为纸，地成册，解读风景背后的时光沉淀。在自然与人文之间，发现世界。身未动，心已远。期待借助照片的色彩，加上文字的描述，为某一段走出去的旅程留下一点纪念。相信，每一张照片、每一段文字、每一秒时光，以及每一寸土地都有着不同的解读，就像每一张平静的面孔背后，都有一个鲜为人知的故事。</p>
 
@@ -101,4 +107,49 @@ comments: true
     });
     map.setFitView(markers);
   });
+</script>
+<script>
+(function () {
+  // 拆成片段，源码里搜不到完整邮箱
+  var u = "hello", d = "4ji", t = "org";
+  var email = u + "@" + d + "." + t;
+
+  var btn = document.getElementById("copyEmail");
+  if (!btn) return;
+
+  btn.addEventListener("click", function () {
+    var done = function () {
+      var old = btn.innerHTML;
+      btn.innerHTML = '<i class="fa-solid fa-check"></i>已复制';
+      btn.classList.remove("btn-info");
+      btn.classList.add("btn-success");
+      setTimeout(function () {
+        btn.innerHTML = old;
+        btn.classList.remove("btn-success");
+        btn.classList.add("btn-info");
+      }, 2000);
+    };
+
+    // 现代浏览器
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(email).then(done).catch(function () {
+        fallback(email, done);
+      });
+    } else {
+      fallback(email, done);   // 旧浏览器降级
+    }
+  });
+
+  function fallback(text, cb) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "absolute";
+    ta.style.left = "-9999px";
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand("copy"); cb(); } catch (e) {}
+    document.body.removeChild(ta);
+  }
+})();
 </script>
