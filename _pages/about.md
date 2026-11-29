@@ -109,6 +109,14 @@ comments: true
   });
 </script>
 <script>
+document.addEventListener('DOMContentLoaded', function () {
+  var list = document.querySelectorAll('[data-bs-toggle="popover"]');
+  Array.prototype.forEach.call(list, function (el) {
+    new bootstrap.Popover(el);
+  });
+});
+</script>
+<script>
 (function () {
   // 拆成片段，源码里搜不到完整邮箱
   var u = "hello", d = "4ji", t = "org";
