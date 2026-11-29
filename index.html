@@ -7,53 +7,25 @@ title: 肆季物語
 
 <!-- Site Title
 ================================================== -->
-<div class="mainheading">
-    <div class="fx-layer is-on" id="leafLayer" aria-hidden="true"></div>
-    <script>
-(function(){
-  if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  var layer = document.getElementById('leafLayer');
-  if (!layer) return;
-
-  // 想混用多种表情就往里加，比如 '🍁','🍂','🍃'
-  var EMOJIS = ['🍁','🍂','🍃'];
-  var N = 16;
-  var rand = function(a,b){ return a + Math.random()*(b-a); };
-  var html = '';
-
-  for (var i = 0; i < N; i++) {
-    var size = rand(14, 26);
-    var dir  = Math.random() < 0.5 ? -1 : 1;
-    var emoji = EMOJIS[(Math.random()*EMOJIS.length)|0];
-
-    var style = [
-      '--x:'      + rand(3, 95).toFixed(1) + '%',
-      '--w:'      + size.toFixed(1) + 'px',
-      '--h:'      + size.toFixed(1) + 'px',
-      '--dur:'    + rand(9, 18).toFixed(2) + 's',
-      '--delay:-' + rand(0, 18).toFixed(2) + 's',
-      '--drift:'  + (dir * rand(10, 140)).toFixed(0) + 'px',
-      '--r0:0deg',
-      '--r1:'     + (dir * rand(300, 900)).toFixed(0) + 'deg',
-      '--sway:'   + rand(2.5, 4.6).toFixed(2) + 's',
-      '--amp:'    + rand(20, 55).toFixed(0) + 'px',
-      '--tilt:'   + rand(10, 25).toFixed(0) + 'deg',
-      '--o:'      + rand(0.5, 0.8).toFixed(2)
-    ].join(';');
-
-    html += '<span class="fx-item" style="' + style + '">'
-          +   '<span class="fx-move">' + emoji + '</span>'
-          + '</span>';
-  }
-  layer.innerHTML = html;
-})();
-</script>
-    <div id="daily">
-        {% include banner.html %}
+<div class="banner" id="themeBanner" style="background-image:url({% include banner.html %})">
+    <div id="daily" class="container">
         <h3 class="sitetitle" id="zh"></h3>
         <p class="lead" id="en"></p>
     </div>
 </div>
+<script>
+(function () {
+  var base = "https://cos.ezradio.net/theme/banner/";
+  var tail = new Date().getDate() % 10;
+  var url  = base + "tbh" + tail + ".avif";
+  var el   = document.getElementById("themeBanner");
+  if (!el) return;
+  var probe = new Image();
+  probe.onload  = function () { el.style.backgroundImage = "url(" + url + ")"; };
+  probe.onerror = function () { /* 保持 banner.html 的兜底图不变 */ };
+  probe.src = url;
+})();
+</script>
 
 <!-- Featured
 ================================================== -->
