@@ -14,7 +14,7 @@ hidden: true
 
 ## 准备干制食材以备不时之需
 
-![作者：Cici GUAN | 版权：CC BY 4.0](https://cos.ezradio.net/post/7274f172293089d68fab137a923bb16b.avif?imageSlim)
+![常见的干货©️Cici GUAN、via Unsplash](https://cos.ezradio.net/post/7274f172293089d68fab137a923bb16b.avif?imageSlim)
 
 干制食材，是指经过干燥处理、可以在室温下较长期储存的食材。也许因为“工序很费工夫”的印象，干制食材容易被看成特别的东西；但实际上，挂面、粉丝、粉条、干果、坚果、紫菜、海带、牛肉干，以及近年来受到关注的脱水蔬菜等，都属于干制食材。它们其实是非常熟悉、常见的食材。
 
