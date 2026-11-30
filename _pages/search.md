@@ -3,6 +3,7 @@ layout: page
 title: 能找到你想要的吗？
 permalink: /search/
 comments: true
+image: https://cos.ezradio.net/theme/hisearch.avif?imageSlim
 ---
 
 <!-- 搜索框区域 -->

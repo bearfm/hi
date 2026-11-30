@@ -3,12 +3,11 @@ layout: page
 title: 永远相信美好的事情即将发生
 permalink: /about/
 comments: true
+image: https://cos.ezradio.net/theme/hiabout.avif?imageSlim
 ---
 
 <div class="row justify-content-between">
 <div class="col-md-8 pe-5">
-
-<p class="mb-5"><img class="shadow-lg" src="https://cos.ezradio.net/theme/about.avif" alt="About" /></p>
 
 <blockquote>有一天，我想要把中国看遍<br/>有一天，我想要把世界看遍</blockquote>
 

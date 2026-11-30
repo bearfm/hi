@@ -2,6 +2,7 @@
 layout: default
 ---
 
+<div class="banner" id="themeBanner" style="background-image:url({% if page.image contains "://" %}{{ page.image }}{% else %}{{ site.baseurl }}/{{ page.image }}{% endif %})"></div>
 <div class="site-content ptop">
 <div class="container">
 <div class="main-content">
