@@ -1,5 +1,5 @@
 ---
 title: 耳朵的旅行
-permalink: /radio/
+permalink: /go-links/radio/
 redirect_to: https://ezradio.net/
 ---
