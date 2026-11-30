@@ -1,7 +1,7 @@
 # Site
 name: "四季物语"
-title: "四季:物语"
-description: "Jekyll template, Medium styled, free for bloggers."
+title: "肆季物語 | 四季物语"
+description: "提供生活探索、旅行随笔、美食家居的思考、观察和主观评论，以及城市独特的文化生活。"
 logo: 'assets/images/logo.png'
 favicon: 'assets/images/logo.png'
 baseurl: ''
@@ -18,7 +18,7 @@ authors:
     email: u4i@qq.com
     web: https://4ji.org
     twitter: https://twitter.com/wowthemesnet
-    description: "Author of Mediumish, a Bootstrap Medium styled template available for WordPress, HTML, Ghost and Jekyll. You are currently previewing Jekyll template demo."
+    description: "我的理想是做一个有文化的暴发户"
   colin:
     name: Colin
     display_name: 熊的猫    
@@ -27,7 +27,7 @@ authors:
     email: wowthemesnet@gmail.com
     web: https://www.wowthemes.net
     twitter: https://twitter.com/wowthemesnet
-    description: "This is the author box. Write a short description of the author here. You are currently previewing Mediumish demo, a Jekyll template compatible with Github pages."
+    description: "天空一无所有，为何给我安慰"
 
 # Plugins
 plugins:
