@@ -1,3 +1,7 @@
+- name: 博友圈
+  url: https://www.boyouquan.com/home/
+  avatar: https://www.boyouquan.com/assets/images/sites/logo/logo-small.svg
+
 - name: 非理勿试
   url: https://www.ntiy.com/
   avatar: https://gravatar.cn/avatar/f8a24e0c241bbc8a305930448f727397?s=80
@@ -28,7 +32,7 @@
 
 - name: 昭君网志
   url: https://www.luzhaojun.com/
-  avatar: https://cravatar.cn/avatar/0fee2bab596e4b95096fbf14ddf6f238?s=80
+  avatar: https://social.luzhaojun.com/fileserver/01KC9MWW4N0PPAGC6ZQH45ERWN/attachment/original/01JV7Q9AKC4KG23F4X789NV324.jpeg
 
 - name: MoraEX
   url: https://www.moraex.com/
