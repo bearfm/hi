@@ -6,7 +6,7 @@ category: [ Notepad,Explore ]
 image: https://cos.ezradio.net/post/b4c128453750c8105d594ae18e0d5c90.avif?imageSlim
 ---
 
-如果不是十一将旅游的目的地临时改为呼和浩特，我可能不会发这篇文章。如果不是选择了乘坐公共交通出行，我可能不会有这个选题。因为我真的被内蒙古自治区的地名搞懵了。
+如果不是十一将旅游的目的地临时改为呼和浩特，我可能不会发这篇文章。如果不是选择了乘坐公共交通出行，我可能不会有这个选题。因为我真的被内蒙古自治区的地名搞懵了。<!--more-->
 
 ![新建成的呼和浩特综合站务楼 ©️章勇](https://cos.ezradio.net/post/4f22600f1520fad13dc3f4d200a7ada6.avif?imageSlim)
 

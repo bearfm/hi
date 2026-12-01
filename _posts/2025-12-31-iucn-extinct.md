@@ -6,7 +6,7 @@ category: [ Explore ]
 image: https://cos.ezradio.net/post/a7e9314093966a9d0b79fcd0cd60a0b1.avif?imageSlim
 ---
 
-2025年的年末，世界自然保护联盟（IUCN）更新了最新一版《濒危物种红色名录》。在密密麻麻的分类与注释中，有几行文字显得格外沉重——几种物种被从“极度濒危（Critically Endangered）”正式划入了“灭绝（Extinct）”。
+2025年的年末，世界自然保护联盟（IUCN）更新了最新一版《濒危物种红色名录》。在密密麻麻的分类与注释中，有几行文字显得格外沉重——几种物种被从“极度濒危（Critically Endangered）”正式划入了“灭绝（Extinct）”。<!--more-->
 
 这不是一次突如其来的噩耗。它更像是一封迟到多年的死亡证明。
 
