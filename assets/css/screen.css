@@ -370,7 +370,6 @@ span.post-read-more a:hover {
     transition: opacity 0.25s ease;
 }
 
-/* 切换文字层：默认隐藏，hover 显示 */
 .logo-main::before,
 .logo-sub::before {
     position: absolute;
@@ -396,7 +395,7 @@ span.post-read-more a:hover {
 
 .logo:hover .logo-main,
 .logo:hover .logo-sub {
-    opacity: 0;
+    color: transparent;
 }
 
 .logo:hover .logo-main::before,
