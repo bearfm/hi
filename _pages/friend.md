@@ -34,10 +34,11 @@ image: https://cos.ezradio.net/theme/hifriend.avif?imageSlim
 <div class="col-md-4">
 
 <div class="sticky-top sticky-top-80">
+<h5>友链请填下表</h5>
 <form action="https://formlm.me/api/v3/share/2Pe6j0r88k8InlWoRTDkhCXj3NpxvHifWNXjxhy2HPJNh8/form" method="POST" class="mt-4">
   <div class="mb-3">
     <label for="name" class="form-label">网站名称 <span class="text-danger">*</span></label>
-    <input type="text" class="form-control" id="name" name="name" placeholder="你的网站叫啥名" required>
+    <input type="text" class="form-control" id="name" name="name" placeholder="你的网站叫什么" required>
   </div>
   <div class="mb-3">
     <label for="url" class="form-label">网站地址 <span class="text-danger">*</span></label>
@@ -51,10 +52,9 @@ image: https://cos.ezradio.net/theme/hifriend.avif?imageSlim
     <label for="description" class="form-label">网站简介</label>
     <textarea class="form-control" id="description" name="description" rows="5" placeholder="一句话介绍你的网站"></textarea>
   </div>
-
   <!-- 蜜罐反垃圾字段，保持隐藏，不要改 name -->
   <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
-  <button type="submit" class="btn btn-primary w-100">提交友情链接申请</button>
+  <button type="submit" class="btn btn-outline-info w-100">提交链接申请</button>
 </form>
 
 </div>
