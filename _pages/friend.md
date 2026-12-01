@@ -60,7 +60,6 @@ image: https://cos.ezradio.net/theme/hifriend.avif?imageSlim
 
   <button type="submit" class="btn btn-primary">发送留言</button>
 </form>
-</form>
 
 </div>
 </div>
