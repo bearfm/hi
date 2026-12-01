@@ -367,7 +367,6 @@ span.post-read-more a:hover {
     line-height: 1;
     writing-mode: vertical-rl;
     position: relative;
-    transition: opacity 0.25s ease;
 }
 
 .logo-main::before,
@@ -379,7 +378,6 @@ span.post-read-more a:hover {
     justify-content: center;
     color: #fff;
     opacity: 0;
-    transition: opacity 0.25s ease;
     pointer-events: none;
 }
 
