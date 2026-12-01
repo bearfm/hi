@@ -9,6 +9,15 @@ image: https://cos.ezradio.net/theme/hifriend.avif?imageSlim
 <div class="row justify-content-between">
 <div class="col-md-8 pe-5">
 
+<blockquote>这个星球上有80亿人<br />最好的你，是不重复别人的自己</blockquote>
+
+<p>用自己的方式分享，用自己的方式热爱，用自己的方式梦想，</p>
+
+<p>自己的方式传递分享，用自己的方式忠于热爱，用自己的方式实现梦想…</p>
+
+<h3>致敬每一个还在坚持创作的你</h3>
+
+
 <div class="row g-3 links-list">
   {% for link in site.data.links %}
   <div class="col-6 col-md-2">
@@ -25,7 +34,16 @@ image: https://cos.ezradio.net/theme/hifriend.avif?imageSlim
 <div class="col-md-4">
 
 <div class="sticky-top sticky-top-80">
-<iframe id='idy_frame' height="100%" width="100%" src="https://wj.qq.com/s2/28890442/n4ra/" frameborder="0" style='min-height:650px' allowfullscreen sandbox="allow-same-origin allow-scripts allow-modals allow-downloads allow-forms allow-popups"></iframe>
+<form action="https://www.snapform.cc/api/f/cmx4cfnle0002i704rn8lwjqo" method="POST">
+  <input type="text" name="name" placeholder="Your name" required />
+  <input type="email" name="email" placeholder="Your email" required />
+  <textarea name="message" placeholder="Your message" required></textarea>
+
+  <!-- Honeypot anti-spam field (keep this hidden) -->
+  <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" />
+
+  <button type="submit">Send</button>
+</form>
 
 </div>
 </div>
