@@ -373,7 +373,6 @@ span.post-read-more a:hover {
 /* 切换文字层：默认隐藏，hover 显示 */
 .logo-main::before,
 .logo-sub::before {
-    content: "";
     position: absolute;
     inset: 0;
     display: flex;
@@ -387,17 +386,14 @@ span.post-read-more a:hover {
 
 .logo-main::before {
     content: "肆季";
-    /* 竖排属性会被继承，横排这个显式复位，保证两字横着排 */
     writing-mode: horizontal-tb;
     letter-spacing: 2px;
 }
 
 .logo-sub::before {
     content: "物語";
-    /* 继承父级的 vertical-rl，天然是竖排，无需额外设置 */
 }
 
-/* hover：原文字淡出，切换文字淡入 */
 .logo:hover .logo-main,
 .logo:hover .logo-sub {
     opacity: 0;
