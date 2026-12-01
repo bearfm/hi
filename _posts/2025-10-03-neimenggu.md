@@ -31,9 +31,7 @@ image: https://cos.ezradio.net/post/b4c128453750c8105d594ae18e0d5c90.avif?imageS
 然后还有几个地方虽然不带前中后左右方位，但是前面的抬头又和这些旗一样，也会让人两眼一黑，比如：科尔沁不仅有右翼前中旗、左翼中后旗，还有一个科尔沁区。同样，前面提到的鄂托克前旗和鄂托克旗、杭锦后旗和杭锦旗也是俩俩相望。
 
 ![位于乌拉特前旗的乌梁素海](https://cos.ezradio.net/post/224311ea63e1ebc8dcf6e262fdae2520.avif?imageSlim)
-
 ![位于乌拉特中旗的乌不浪口风蚀冰臼地质公园 ©️风雪夜归人](https://cos.ezradio.net/post/f111e71ff36d5ec6cc1fcd6ced6ee27c.avif?imageSlim)
-
 ![乌拉特后旗风景](https://cos.ezradio.net/post/aff3dab10d9c4346d68e45cef092c30e.avif?imageSlim)
 
 这就是内蒙古独有的地名规划，在地图上，内蒙古的盟、旗、苏木、嘎查在全国都特别炸裂。其实这些特殊的行政区域划分，有着非常复杂的历史因素。
