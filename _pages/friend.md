@@ -34,15 +34,32 @@ image: https://cos.ezradio.net/theme/hifriend.avif?imageSlim
 <div class="col-md-4">
 
 <div class="sticky-top sticky-top-80">
-<form action="https://www.snapform.cc/api/f/cmx4cfnle0002i704rn8lwjqo" method="POST">
-  <input type="text" name="name" placeholder="Your name" required />
-  <input type="email" name="email" placeholder="Your email" required />
-  <textarea name="message" placeholder="Your message" required></textarea>
+<form action="https://www.snapform.cc/api/f/cmx4cfnle0002i704rn8lwjqo" method="POST" class="mt-4">
+  <div class="mb-3">
+    <label for="name" class="form-label">网站名称</label>
+    <input type="text" class="form-control" id="name" name="name" placeholder="你的网站叫啥名" required>
+  </div>
 
-  <!-- Honeypot anti-spam field (keep this hidden) -->
-  <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" />
+  <div class="mb-3">
+    <label for="url" class="form-label">网站地址</label>
+    <input type="url" class="form-control" id="url" name="url" placeholder="https://" required>
+  </div>
 
-  <button type="submit">Send</button>
+  <div class="mb-3">
+    <label for="url" class="form-label">网站图标</label>
+    <input type="url" class="form-control" id="url" name="url" placeholder="Gravatar或favicon图片地址" required>
+  </div>
+
+  <div class="mb-3">
+    <label for="message" class="form-label">网站简介</label>
+    <textarea class="form-control" id="message" name="message" rows="5" placeholder="一句话介绍你的网站" required></textarea>
+  </div>
+
+  <!-- 蜜罐反垃圾字段，保持隐藏，不要改 name -->
+  <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+  <button type="submit" class="btn btn-primary">发送留言</button>
+</form>
 </form>
 
 </div>
