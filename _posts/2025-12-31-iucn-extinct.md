@@ -78,7 +78,6 @@ image: https://cos.ezradio.net/post/a7e9314093966a9d0b79fcd0cd60a0b1.avif?imageS
 ![毛里求斯柿树](https://cos.ezradio.net/post/4d403c2dc2c1ef1896299e17230e174e.avif?imageSlim)
 ![夏威夷桔梗](https://cos.ezradio.net/post/c6cc647a2908b19dec228df715ccea46.avif?imageSlim)
 ![佛得角芋螺](https://cos.ezradio.net/post/ef2a92194526854d7e6b2cea981cfbb0.avif?imageSlim)
-![.jpg][6]
 
 它们不会迁徙，也不会逃离。
 当土地被占用、森林被砍伐、海岸被硬化，它们唯一的选择，只有消亡。
