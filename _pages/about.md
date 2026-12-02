@@ -1,6 +1,6 @@
 ---
 layout: page
-title: 永远相信美好的事情即将发生
+title: 欢迎来到【四季物语】
 permalink: /about/
 comments: true
 image: https://cos.ezradio.net/theme/hiabout.avif?imageSlim
@@ -11,7 +11,13 @@ image: https://cos.ezradio.net/theme/hiabout.avif?imageSlim
 
 <blockquote>有一天，我想要把中国看遍<br/>有一天，我想要把世界看遍</blockquote>
 
-<p>我走过许多地方的路，行过许多地方的桥，看过许多次数的云，喝过许多种类的酒，但却一直不曾因何而停下。我追寻五湖四海中的绚烂，也思考三餐四季里的意义，用脚步丈量山川湖泊，用眼睛发现好奇的美。在理想与现实交界处，悄悄写下一个人所见的真相与邂逅。</p>
+<p>在阿尔卑斯山一处风景秀美却也极为险峻的山路转弯处，经常发生事故，可即使如此，来往的车辆依旧疾驰而过，不断更换的警示牌没有起到任何作用，直到有一天那里立起一块木牌，写着“慢慢走，欣赏啊”，人们才猛然惊觉，原来只记得埋头赶路，竟忘了看看这满目秀丽。</p>
+
+<p>人生何尝不是如此？<br/>
+有时我们也想屏蔽喧嚣，虽然四周车水马龙；<br/>
+有时我们也会厌倦忙碌，尽管路人行色匆匆。<br/>
+只有我们自己知道，世界有多浮躁，你的心就有多安静。<br/>
+当社交网络的信息越来越疯狂的涌入我们的生活，你是否也想关掉它，给内心腾出一片空间，思考、书写、聆听、欣赏……</p>
 
 <h3>联系方式</h3>
 
@@ -23,9 +29,9 @@ image: https://cos.ezradio.net/theme/hiabout.avif?imageSlim
    data-bs-title="微信扫码"
    data-bs-content='<img src="https://cos.ezradio.net/post/88512871bed01e129d0a87dcb866ac20.avif?imageSlim" alt="微信二维码" style="width:150px;height:150px;display:block;">'><i class="fa-brands fa-weixin"></i>微信</a> <a target="_blank" href="https://github.com/bearfm" class="btn btn-outline-dark"><i class="fa-brands fa-github"></i>Github</a> <a  href="javascript:void(0);" class="btn btn-outline-warning" id="copyEmail" title="点击复制邮箱"><i class="fa-solid fa-envelope"></i>Email</a> <a target="_blank" href="https://t.me/toluckily" class="btn btn-outline-info"><i class="fa-brands fa-telegram"></i>Telegram</a> <a target="_blank" href="tencent://message/?uin=5592112&Site=qq&Menu=yes" class="btn btn-outline-primary"><i class="fa-brands fa-qq"></i>QQ</a></p>
 
-<p>行做笔，心当墨。记录跋山涉水的个人感悟；路为纸，地成册，解读风景背后的时光沉淀。在自然与人文之间，发现世界。身未动，心已远。期待借助照片的色彩，加上文字的描述，为某一段走出去的旅程留下一点纪念。相信，每一张照片、每一段文字、每一秒时光，以及每一寸土地都有着不同的解读，就像每一张平静的面孔背后，都有一个鲜为人知的故事。</p>
+<p>欢迎通过以上方式联系我</p>
 
-<h3>我所走过的足迹（还在补充各种）</h3>
+<h3>走过的足迹（还在增加中）</h3>
 
 <div id="my-footprints-map" style="width: 100%; height: 400px;"></div>
 

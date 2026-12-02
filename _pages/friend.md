@@ -15,8 +15,11 @@ image: https://cos.ezradio.net/theme/hifriend.avif?imageSlim
 
 <p>自己的方式传递分享，用自己的方式忠于热爱，用自己的方式实现梦想…</p>
 
-<h3>致敬每一个还在坚持创作的你</h3>
+<p>这世上有和你一样渴望宁静的人，Ta们正在这里，倾听时间，书写生活。</p>
 
+<p>请停下内心的匆忙，在网络不起眼的角落，打开那扇窗吧。</p>
+
+<h3>致敬每一个还在坚持创作的你</h3>
 
 <div class="row g-3 links-list">
   {% for link in site.data.links %}
