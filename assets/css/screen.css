@@ -1120,12 +1120,11 @@ iframe {
 }
 
 .banner {
-    margin-block-start: 70px;
-    line-height: 1.6;
-    background: #f7f5f0;
-    height: 300px;
     display: flex!important;
+    background: #f7f5f0 center;
     background-size: cover;
+    height: 350px;
+    line-height: 1.6;
 }
 
 .banner h3.sitetitle {
@@ -1143,7 +1142,7 @@ iframe {
     padding: 20px 25px;
     border-radius: .25rem;
     height: 160px;
-    margin-block-start: 70px;
+    margin-block-start: 120px;
 }
 
 .titlea:hover {
