@@ -19,7 +19,7 @@ image: https://cos.ezradio.net/theme/hiabout.avif?imageSlim
 只有我们自己知道，世界有多浮躁，你的心就有多安静。<br/>
 当社交网络的信息越来越疯狂的涌入我们的生活，你是否也想关掉它，给内心腾出一片空间，思考、书写、聆听、欣赏……</p>
 
-<h3>联系方式</h3>
+<h2>联系方式</h2>
 
 <p><a href="javascript:void(0);" class="btn btn-outline-success"
    data-bs-toggle="popover"
@@ -31,7 +31,7 @@ image: https://cos.ezradio.net/theme/hiabout.avif?imageSlim
 
 <p>欢迎通过以上方式联系我</p>
 
-<h3>走过的足迹（还在增加中）</h3>
+<h2>走过的足迹（还在增加中）</h2>
 
 <div id="my-footprints-map" style="width: 100%; height: 400px;"></div>
 

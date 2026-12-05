@@ -19,7 +19,7 @@ image: https://cos.ezradio.net/theme/hifriend.avif?imageSlim
 
 <p>请停下内心的匆忙，在网络不起眼的角落，打开那扇窗吧。</p>
 
-<h3>致敬每一个还在坚持创作的你</h3>
+<h2>致敬每一个还在坚持创作的你</h2>
 
 <div class="row g-3 links-list">
   {% for link in site.data.links %}
