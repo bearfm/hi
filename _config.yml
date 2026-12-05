@@ -2,6 +2,8 @@
 name: "四季物语"
 title: "肆季物語 | 四季物语"
 description: "提供生活探索、旅行随笔、美食家居的思考、观察和主观评论，以及城市独特的文化生活。"
+lang: zh-CN
+locale: zh_CN
 logo: 'assets/images/logo.png'
 favicon: 'assets/images/logo.png'
 baseurl: ''
