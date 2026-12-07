@@ -12,7 +12,7 @@ document.documentElement.setAttribute('data-theme', t);
 <title>{{ page.title }} | {{site.name}}（4ji.org）</title>
 {% seo %}
 <link rel="stylesheet" href="https://cos.ezradio.net/ajax/libs/bootstrap/5.3.9/css/bootstrap.min.css" integrity="sha512-ZuV2yPmu5OcwTgfUHURSM2QYEMPA9UIPpMr/U9gJEdRB+1VcCJaUc/GJrO9WwZVNR3JB7mgzkRtRwor+BcaPAA==" crossorigin="anonymous" referrerpolicy="no-referrer">
-<link href="{{ site.baseurl }}/assets/css/screen.css?j=1207dx" rel="stylesheet">
+<link href="{{ site.baseurl }}/assets/css/screen.css?v=0.9.2" rel="stylesheet">
 <link href="{{ site.baseurl }}/assets/css/main.css" rel="stylesheet">
 <link rel="stylesheet" href="https://fonts.googleapis.cn/css2?family=LXGW+WenKai+Mono+TC&family=Mochiy+Pop+P+One&family=Noto+Serif+SC:wght@200..900&display=swap">
 <link rel="stylesheet" href="https://cos.ezradio.net/ajax/libs/font-awesome/7.3.1/css/all.css" crossorigin="anonymous" referrerpolicy="no-referrer">
@@ -90,27 +90,14 @@ document.documentElement.setAttribute('data-theme', t);
  
 <div class="alertbar">
 	<div class="container text-center">
-		<form id="amber-sub-bar" style="display:flex;gap:8px;align-items:center;max-width:560px">
-  <input name="email" type="email" required placeholder="输入邮箱订阅「四季物语 · 电子报」" style="flex:1;padding:8px 12px;border:1px solid #d6cfc4;border-radius:8px;font-size:14px" />
-  <input name="website" type="text" style="display:none" tabindex="-1" autocomplete="off" />
-  <button type="submit" style="padding:8px 16px;border:0;border-radius:8px;background:#ff7a19;color:#fff;font-size:14px;cursor:pointer">订阅</button>
-  <span data-msg style="font-size:12px;color:#666"></span>
-</form>
-<script>
-document.getElementById("amber-sub-bar").addEventListener("submit", async (e) => {
-  e.preventDefault();
-  const f = e.currentTarget, msg = f.querySelector("[data-msg]");
-  msg.textContent = "提交中...";
-  const res = await fetch("https://amber.pub/api/newsletter/subscribe/calabozo", {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ email: f.email.value, website: f.website.value })
-  });
-  const data = await res.json();
-  msg.textContent = res.ok ? data.message : (data.error || "订阅失败");
-  if (res.ok) f.reset();
-});
-</script>
+		<form id="amber-sub-bar" class="wj-contact-form validate" target="_blank" novalidate>
+             <div class="mc-field-group">
+                <input name="email" type="email" required placeholder="输入邮箱订阅「四季物语 · 电子报」"  class="required email" id="mce-EMAIL"  />
+                <input name="website" type="text" style="display:none" tabindex="-1" autocomplete="off" />
+                <button type="submit"  class="heart">订阅</button>
+                <span data-msg style="font-size:12px;color:#666"></span>
+             </div>
+        </form>
 	</div>
 </div>
 </div>
@@ -176,6 +163,20 @@ document.getElementById('themeBtn').onclick = ()=>{
   localStorage.setItem('theme', next);
 }
 </script>
+<script>
+document.getElementById("amber-sub-bar").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const f = e.currentTarget, msg = f.querySelector("[data-msg]");
+  msg.textContent = "提交中...";
+  const res = await fetch("https://amber.pub/api/newsletter/subscribe/calabozo", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ email: f.email.value, website: f.website.value })
+  });
+  const data = await res.json();
+  msg.textContent = res.ok ? data.message : (data.error || "订阅失败");
+  if (res.ok) f.reset();
+});
 </script>
 </body>
 </html>

@@ -344,7 +344,7 @@ span.post-read-more a:hover {
 }
 
 .logo:hover {
-    background: url('https://cos.ezradio.net/theme/logos/daxue.avif');
+    background: url('https://cos.ezradio.net/theme/logo.avif');
     background-size: cover;
 }
 
@@ -408,6 +408,7 @@ span.post-read-more a:hover {
     padding-block-end: 12px;
     font-size: 0.8rem;
     margin-block-start: 50px;
+    margin-block-end: 62px;
     position: relative;
 }
 
