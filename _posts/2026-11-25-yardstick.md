@@ -4,8 +4,6 @@ title:  "自己的尺子"
 author: me
 categories: [ Notepad ]
 image: https://cos.ezradio.net/post/7ba08b3b8566717f7e0c0fac9bfea581.avif?imageSlim
-featured: true
-hidden: true
 ---
 不知道物品的长度或大小时，能派上用场的是“尺子”。因为尺子可以测量出大致的尺寸，并通过精密的数值鲜明标示。另一方面，还有一种可以测量鲜度或舒适感等原本难以数值化的物品价值的“尺子”。“5星”“满分”等评价就是吧。本次就围绕作为事物测定基准的“尺子”来探讨。<!--more-->
 
